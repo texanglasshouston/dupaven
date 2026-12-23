@@ -26,3 +26,9 @@ footer.site{margin-top:4rem;border-top:1px solid var(--line);padding:2.5rem 0;co
 .swatch{width:44px;height:44px;border-radius:50%;border:2px solid #fff;box-shadow:0 0 0 1px var(--line);display:inline-block;vertical-align:middle;margin-right:.6rem}
 @media(max-width:640px){nav.main{gap:.7rem;font-size:.94rem}.hero{padding-top:2.8rem}.nav{align-items:flex-start;flex-direction:column}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+/* Ingredient checker + aggregator tables (append-only) */
+textarea{width:100%;padding:.8rem;border:1px solid #d8c7bf;border-radius:12px;background:#fff;font:inherit;resize:vertical}
+.checker-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1rem;margin:1rem 0}
+.checker-results{margin-top:1.5rem}
+.inci-list{margin:.4rem 0;padding-left:1.2rem;overflow-wrap:anywhere}
+table.wrap-table th,table.wrap-table td{white-space:normal;vertical-align:top}
