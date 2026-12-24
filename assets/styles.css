@@ -79,3 +79,10 @@ nav.main a{padding:.45rem .65rem;border-radius:999px}nav.main a:hover{background
 .consent-actions button{font:inherit;font-weight:800;border-radius:999px;padding:.6rem 1.1rem;cursor:pointer;border:1px solid var(--burgundy)}
 #consent-accept{background:var(--burgundy);color:#fff}
 #consent-reject{background:#fff;color:var(--burgundy)}
+.share-row{display:flex;gap:.7rem;flex-wrap:wrap;align-items:center;margin:1rem 0 1.2rem}
+.pin-save,.pin-follow{display:inline-flex;align-items:center;gap:.45rem;background:#e60023;color:#fff!important;padding:.65rem 1.1rem;border-radius:999px;text-decoration:none;font-weight:800;border:1px solid #e60023}
+.pin-follow{background:#fff;color:#b8001c!important}
+.pin-save:hover,.pin-follow:hover{filter:brightness(1.08)}
+.pin-save:focus-visible,.pin-follow:focus-visible,.nav-pin:focus-visible{outline:3px solid #b98a4e;outline-offset:2px}
+.nav-pin{font-weight:800;color:#b8001c!important}
+.foot .pin-follow{margin-top:.6rem}
