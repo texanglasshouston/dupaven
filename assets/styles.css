@@ -73,3 +73,9 @@ nav.main a{padding:.45rem .65rem;border-radius:999px}nav.main a:hover{background
  .verdict-grid{flex-direction:column;align-items:flex-start}
  .hero::after{font-size:12rem;right:-2rem}
 }
+.consent-banner{position:fixed;left:1rem;right:1rem;bottom:1rem;z-index:50;background:#fff;color:var(--ink);border:1px solid var(--champagne);border-radius:16px;padding:1rem 1.2rem;box-shadow:0 12px 40px rgba(60,10,25,.25);max-width:720px;margin:0 auto}
+.consent-banner p{margin:.2rem 0 .8rem}
+.consent-actions{display:flex;gap:.6rem;flex-wrap:wrap}
+.consent-actions button{font:inherit;font-weight:800;border-radius:999px;padding:.6rem 1.1rem;cursor:pointer;border:1px solid var(--burgundy)}
+#consent-accept{background:var(--burgundy);color:#fff}
+#consent-reject{background:#fff;color:var(--burgundy)}
