@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-label="Rare Beauty Blush Dupes by Shade">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff6ec"/><stop offset=".55" stop-color="#f3d9d7"/><stop offset="1" stop-color="#e8b7b0"/></linearGradient></defs>
+<rect width="1200" height="630" fill="url(#g)"/><circle cx="1040" cy="80" r="190" fill="#b98a4e" opacity=".18"/><circle cx="90" cy="570" r="150" fill="#6b1229" opacity=".10"/>
+<text x="70" y="82" font-family="Arial" font-size="24" letter-spacing="5" font-weight="bold" fill="#a63d57">SHADE MATCH</text>
+<text y="160" font-family="Georgia,serif" font-size="56" font-weight="bold" fill="#6b1229"><tspan x="70" dy="0">Rare Beauty Blush Dupes</tspan><tspan x="70" dy="62">by Shade</tspan></text>
+<text x="70" y="304" font-family="Arial" font-size="27" fill="#2b1a1e">All 16 shades mapped</text>
+<rect x="70" y="339" width="430" height="54" rx="27" fill="#6b1229"/><text x="285" y="375" text-anchor="middle" font-family="Arial" font-size="24" font-weight="bold" fill="#fffaf4">Matte + dewy finishes</text>
+<g><rect x="826.5" y="144" width="57.0" height="46" rx="8" fill="#b98a4e"/>
+<rect x="839.8" y="176" width="30.400000000000002" height="22" fill="#8a6435"/>
+<rect x="760" y="190" width="190" height="330" rx="26" fill="#6b1229" stroke="#b98a4e" stroke-width="3"/>
+<rect x="778" y="224" width="154" height="240" rx="16" fill="#fffaf4" opacity="0.92"/>
+<text x="855.0" y="347.0" text-anchor="middle" font-family="Georgia,serif" font-size="30" fill="#6b1229" font-weight="bold">BLUSH</text>
+<text x="855.0" y="383.0" text-anchor="middle" font-family="Arial" font-size="19" fill="#2b1a1e">16 shades</text></g>
+<g><rect x="1031.0" y="204" width="48.0" height="46" rx="8" fill="#b98a4e"/>
+<rect x="1042.2" y="236" width="25.6" height="22" fill="#8a6435"/>
+<rect x="975" y="250" width="160" height="270" rx="26" fill="#e9c9a8" stroke="#b98a4e" stroke-width="3"/>
+<rect x="993" y="284" width="124" height="180" rx="16" fill="#fffaf4" opacity="0.92"/>
+<text x="1055.0" y="377.0" text-anchor="middle" font-family="Georgia,serif" font-size="30" fill="#6b1229" font-weight="bold">DUPE</text>
+<text x="1055.0" y="413.0" text-anchor="middle" font-family="Arial" font-size="19" fill="#2b1a1e">by shade</text></g>
+<text x="70" y="590" font-family="Arial" font-size="22" letter-spacing="3" fill="#6b1229" font-weight="bold">DUPAVEN · DATED PRICES · NOT TESTED</text></svg>

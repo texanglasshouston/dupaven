@@ -86,3 +86,4 @@ nav.main a{padding:.45rem .65rem;border-radius:999px}nav.main a:hover{background
 .pin-save:focus-visible,.pin-follow:focus-visible,.nav-pin:focus-visible{outline:3px solid #b98a4e;outline-offset:2px}
 .nav-pin{font-weight:800;color:#b8001c!important}
 .foot .pin-follow{margin-top:.6rem}
+.article-hero,.article-visual{margin:1.2rem 0}.article-hero img,.article-visual img{width:100%;height:auto;border-radius:18px;border:1px solid var(--line);box-shadow:0 14px 36px rgba(90,40,50,.12);display:block}.article-hero figcaption,.article-visual figcaption{font-size:.86rem;color:#6b5560;margin-top:.45rem}
